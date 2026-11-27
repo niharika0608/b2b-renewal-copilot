@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Audit log (local, append-only; may contain account IDs)
+logs/
+
+# Streamlit
+.streamlit/secrets.toml
