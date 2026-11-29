@@ -353,7 +353,7 @@ with st.sidebar:
     st.caption(f"Model {MODEL_ID} · max_tokens {MAX_TOKENS}")
 
 st.title("Autonomous B2B Renewal & Churn Copilot")
-st.caption("Embedded Lending & Fintech Portfolio Governance")
+st.caption("Enterprise Fintech SaaS & Payments Portfolio Governance")
 kpi_slot = st.container()  # filled at the end of the run, so it counts actions taken in this run
 
 left, right = st.columns([45, 55], gap="large")
